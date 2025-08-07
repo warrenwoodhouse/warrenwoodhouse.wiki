@@ -18,7 +18,8 @@
 |wiki_page=[https://warrenwoodhouse.blogspot.com/wiki/Warren_Woodhouse_Wiki Warren Woodhouse Wiki]
 |height=120
 |width=140
-<noinclude>Template by [https://warrenwoodhouse.blogspot.com/wiki/Warren_Woodhouse_Wiki Warren Woodhouse Wiki] on Blogger.</noinclude>}}
+}}
+<noinclude>Template by [https://warrenwoodhouse.blogspot.com/wiki/Warren_Woodhouse_Wiki Warren Woodhouse Wiki] on Blogger.</noinclude>
 
 <code>{{PhotoDetails
 |title=
@@ -40,4 +41,5 @@
 |wiki_page=
 |height=
 |width=
-<noinclude>Template by [https://warrenwoodhouse.blogspot.com/wiki/Warren_Woodhouse_Wiki Warren Woodhouse Wiki] on Blogger.</noinclude>}}</code>
+}}
+<noinclude>Template by [https://warrenwoodhouse.blogspot.com/wiki/Warren_Woodhouse_Wiki Warren Woodhouse Wiki] on Blogger.</noinclude></code>
