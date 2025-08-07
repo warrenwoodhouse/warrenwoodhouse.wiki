@@ -1,0 +1,22 @@
+<code>{{PhotoDetails
+|title=
+|description=
+|url=
+|license=
+|date_and_time=
+|latitude_and_longitude=
+|hashtags=
+|photographer=
+|in_the_photo=
+|comments=
+|photo_id=
+|camera_make=
+|camera_model=
+|status=
+|photo_album=
+|category=
+|wiki_page=
+|height=
+|width=
+}}
+<noinclude>Template by [https://warrenwoodhouse.blogspot.com/wiki/Warren_Woodhouse_Wiki Warren Woodhouse Wiki] on Blogger.</noinclude></code>
