@@ -1,4 +1,4 @@
-{{PhotoDetails
+{{Template:PhotoDetails
 |title=Example
 |description=Description goes here
 |url=image url goes here
@@ -21,7 +21,7 @@
 }}
 <noinclude>Template by [https://warrenwoodhouse.blogspot.com/wiki/Warren_Woodhouse_Wiki Warren Woodhouse Wiki] on Blogger.</noinclude>
 
-<code>{{PhotoDetails
+<code>{{Template:PhotoDetails
 |title=
 |description=
 |url=
