@@ -1,1 +1,1 @@
-Welcome to the warrenwoodhouse wiki!
+Welcome to the Warren Woodhouse Wiki. Originally on Fandom, this wiki has migrated to [Warren Woodhouse Wiki](https://warrenwoodhouse.blogspot.com/wiki/Warren_Woodhouse_Wiki) on Blogger.
