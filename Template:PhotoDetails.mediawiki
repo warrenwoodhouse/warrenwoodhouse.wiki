@@ -1,3 +1,26 @@
+{{PhotoDetails
+|title=Example
+|description=Description goes here
+|url=image url goes here
+|license=license details goes here
+|date_and_time=dd/mm/yyyy 13:50
+|latitude_and_longitude=00.00,-00.00
+|hashtags=#example
+|photographer=Name of person
+|in_the_photo=Name of person
+|comments=Add comments here or link to discussion page
+|photo_id=id of photo such as DCIM1440
+|camera_make=Nikon
+|camera_model=D3300
+|status=available
+|photo_album=url goes here
+|category=Example
+|wiki_page=[https://warrenwoodhouse.blogspot.com/wiki/Warren_Woodhouse_Wiki Warren Woodhouse Wiki]
+|height=120
+|width=140
+}}
+<noinclude>Template by [https://warrenwoodhouse.blogspot.com/wiki/Warren_Woodhouse_Wiki Warren Woodhouse Wiki] on Blogger.</noinclude>
+
 <code>{{PhotoDetails
 |title=
 |description=
