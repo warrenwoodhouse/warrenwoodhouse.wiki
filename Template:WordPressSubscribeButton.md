@@ -11,7 +11,7 @@
 10. Head to Customize and type the following **BEFORE** the end head tag in your Blogger’s template theme. I’ve included the end head tag below for your convenience
 
 # Blogger Template
-<code>
+<code><nowiki>
 <script id="wpcom-actionbar-placeholder-js-extra">
 var actionbardata = {"siteID":"95140160","postID":"0","siteURL":"https:\/\/warrenwoodhouse.blogspot.com","xhrURL":"https:\/\/warrenwoodhouse.wordpress.com\/wp-admin\/admin-ajax.php","nonce":"512af0c249","isLoggedIn":"","statusMessage":"","subsEmailDefault":"instantly","proxyScriptUrl":"https:\/\/s0.wp.com\/wp-content\/js\/wpcom-proxy-request.js?ver=20211021","shortlink":"https:\/\/warrenwoodhouse.blogspot.com","i18n":
 {"followedText":"New posts from this blog will now appear in your <a href=\"https:\/\/[wordpress.com](http://wordpress.com/)\/reader\">WordPress Reader<\/a>","foldBar":"Collapse this bar","unfoldBar":"Expand this bar","shortlinkCopied":"Blog link copied to clipboard."}};
@@ -20,12 +20,13 @@ var actionbardata = {"siteID":"95140160","postID":"0","siteURL":"https:\/\/warre
 type="application/rsd+xml"  
 title="RSD" href="https://warrenwoodhouse.wordpress.com/xmlrpc.php?rsd" />
 </head>
+</nowiki>
 </code>
 
 # Footer
 This code goes in the footer section of your Blogger blog. Open up the dashboard for your blog on Blogger, navigate to Layout and in the footer section, select add gadget then select HTML/JavaScript. The following code must be placed in there however like earlier, change the values and information to match your WordPress blog and Blogger blog.
 
-<code>
+<code><nowiki>
 <div id="actionbar" dir="ltr" style="display: none;"
 			class="actnbr-pub-minileven actnbr-has-follow actnbr-has-actions">
 		<ul>
@@ -126,4 +127,5 @@ window.addEventListener( "DOMContentLoaded", function( event ) {
 	document.body.appendChild( script );
 } );
 </script>
+</nowiki>
 </code>
