@@ -26,4 +26,4 @@ title="RSD" href="https://warrenwoodhouse.wordpress.com/xmlrpc.php?rsd" />
 # Footer
 This code goes in the footer section of your Blogger blog. Open up the dashboard for your blog on Blogger, navigate to Layout and in the footer section, select add gadget then select HTML/JavaScript. The following code must be placed in there however like earlier, change the values and information to match your WordPress blog and Blogger blog.
 
-[CLICK HERE](https://github.com/warrenwoodhouse/warrenwoodhouse/blob/master/bloggergadgets-footer-wordpressactionbar.txt) to see the template in TXT format
+[CLICK HERE](https://raw.githubusercontent.com/warrenwoodhouse/warrenwoodhouse/refs/heads/master/bloggergadgets-footer-wordpressactionbar.txt) to see the template in TXT format
