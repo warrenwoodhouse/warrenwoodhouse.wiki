@@ -1,0 +1,1 @@
+The wiki article has moved. [CLICK HERE](https://github.com/warrenwoodhouse/warrenwoodhouse/blob/master/bloggerposttemplates-filedetails.md) to view the new page.
